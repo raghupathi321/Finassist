@@ -1,0 +1,166 @@
+{
+  "overview": {
+    "net_worth": 64177320257.8,
+    "total_loans": 38135884006.9,
+    "assets_value": 38139489961.19,
+    "debt_ratio": 0.594
+  },
+  "asset_allocation": {
+    "liquid_assets": 41194089193.2,
+    "fixed_income": 8000000000,
+    "equities": {
+      "technology": 8500000000,
+      "energy": 4200000000,
+      "finance": 3890000000,
+      "healthcare": 1800000000,
+      "consumer_goods": 1500000000
+    },
+    "real_estate": {
+      "primary_home": {"value": 12000000000, "rental_income": 0},
+      "rental_property": {"value": 6500000000, "rental_income": 600000}
+    },
+    "alternative_investments": {
+      "gold": 200000000,
+      "cryptocurrency": 150000000,
+      "private_equity": 800000000,
+      "art_collectibles": 100000000
+    },
+    "business_ownership": {
+      "tech_consultancy": {
+        "value": 2500000000,
+        "annual_revenue": 600000000,
+        "profit_margin": 0.25
+      }
+    }
+  },
+  "investments": [
+    {
+      "name": "Apple Inc. (AAPL)",
+      "type": "Equity",
+      "quantity": 350,
+      "purchase_date": "2022-01-15",
+      "purchase_value": 72000,
+      "current_value": 85000,
+      "rate_of_return": 0.18
+    },
+    {
+      "name": "Reliance Industries Ltd.",
+      "type": "Equity",
+      "quantity": 500,
+      "purchase_date": "2021-09-12",
+      "purchase_value": 117000,
+      "current_value": 130000,
+      "rate_of_return": 0.11
+    },
+    {
+      "name": "US Treasury Bond (10Y)",
+      "type": "Bond",
+      "purchase_value": 500000,
+      "current_value": 520000,
+      "coupon_rate": 0.04,
+      "maturity_year": 2030
+    },
+    {
+      "name": "HDFC Balanced Advantage Fund",
+      "type": "Mutual Fund",
+      "investment_value": 1200000,
+      "current_value": 1314000,
+      "rate_of_return": 0.095,
+      "since": "2021-01-01"
+    },
+    {
+      "name": "Bitcoin",
+      "type": "Cryptocurrency",
+      "quantity": 0.8,
+      "purchase_value": 1800000,
+      "current_value": 2400000,
+      "volatility": 0.45
+    }
+  ],
+  "liabilities": [
+    {
+      "type": "mortgage",
+      "balance": 12000000,
+      "interest_rate": 0.068,
+      "monthly_payment": 90000,
+      "property": "Primary Home"
+    },
+    {
+      "type": "personal_loan",
+      "balance": 2000000,
+      "interest_rate": 0.09,
+      "monthly_payment": 22000,
+      "term_remaining_years": 2
+    },
+    {
+      "type": "car_loan",
+      "balance": 800000,
+      "interest_rate": 0.1,
+      "monthly_payment": 15000
+    },
+    {
+      "type": "credit_card",
+      "limit": 500000,
+      "balance": 120000,
+      "interest_rate": 0.24,
+      "minimum_payment": 5000
+    },
+    {
+      "type": "business_loan",
+      "balance": 3000000,
+      "interest_rate": 0.075,
+      "monthly_payment": 40000,
+      "purpose": "Working capital"
+    }
+  ],
+  "monthly_expenses": {
+    "housing": 95000,
+    "transportation": 25000,
+    "food": 30000,
+    "utilities": 10000,
+    "healthcare": 12000,
+    "travel_entertainment": 25000,
+    "education": 10000,
+    "personal_care": 8000,
+    "insurance_premiums": 12000,
+    "gifts_donations": 5000,
+    "business_expenses": 20000,
+    "other": 6000
+  },
+  "monthly_cashflow": {
+    "2025-10": 6612069.04,
+    "2025-09": 12258313.66
+  },
+  "goals": {
+    "retirement": {
+      "target_age": 55,
+      "desired_annual_income": 2400000,
+      "current_savings": 13000000,
+      "expected_return": 0.08
+    },
+    "major_purchases": [
+      {"item": "Vacation Home", "cost": 9000000, "year": 2032},
+      {"item": "Luxury Electric Car", "cost": 3000000, "year": 2027}
+    ],
+    "legacy": {
+      "charity_donation": 1000000,
+      "inheritance_target": 5000000
+    },
+    "education_fund": {
+      "for": "Children",
+      "target_amount": 2500000,
+      "year": 2030
+    }
+  },
+  "tax_info": {
+    "tax_bracket": 0.25,
+    "tax_advantaged_accounts": ["PPF", "NPS", "ELSS"],
+    "tax_saving_goal": 500000
+  },
+  "upcoming_changes": {
+    "inheritance_expected": true,
+    "inheritance_value": 2000000,
+    "planned_spending_changes": "Reduce travel costs next year by 20%",
+    "business_expansion_plan": "Open 2 new regional offices by 2026"
+  }
+}

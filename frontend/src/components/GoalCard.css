@@ -1,0 +1,135 @@
+/* --- Overall Layout Reset --- */
+.goal-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.2rem;
+  padding: 1.5rem;
+  position: relative;
+  background-color: #fff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.goal-card > * {
+  width: 100%;
+}
+
+/* --- Header: Title + Actions neatly aligned --- */
+.goal-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.goal-card-header > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.goal-title {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #1e293b;
+  margin: 0;
+  word-break: break-word;
+}
+
+/* --- Progress Section Clean Alignment --- */
+.goal-card-progress-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.progress-details {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #475569;
+}
+
+.progress-bar-container {
+  position: relative;
+  width: 100%;
+  height: 10px;
+  background-color: #f1f5f9;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #6366f1, #4f46e5);
+  border-radius: 10px;
+  transition: width 0.5s ease-in-out;
+}
+
+.progress-percentage {
+  align-self: flex-end;
+  font-size: 0.85rem;
+  color: #4f46e5;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* --- Deadline Section Refined --- */
+.goal-card-deadline {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+  color: #475569;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 0.75rem;
+  margin-top: 0.25rem;
+  padding-left: 1rem; /* 👈 Adds space from the left edge */
+}
+
+/* --- Add Savings Section Layout --- */
+.goal-card-add-savings {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.add-savings-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.add-savings-input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+  outline: none;
+}
+
+.add-savings-button {
+  background-color: #22c55e;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.add-savings-button:hover {
+  background-color: #16a34a;
+  transform: scale(1.05);
+}
